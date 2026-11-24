@@ -49,7 +49,7 @@ class Prepend
         $l10nFilename = implode(DIRECTORY_SEPARATOR, [App::config()->varRoot(), 'plugins', My::id(), 'admin']);
         $file         = Path::real($l10nFilename . '.po');
         if ($file !== false && file_exists($file)) {
-            $file = Path::real($l10nFilename, false);
+            $file = Path::real($l10nFilename);
             if ($file !== false) {
                 App::lang()->set($file);
             }
