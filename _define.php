@@ -18,9 +18,9 @@ if (isset($this) && is_object($this) && method_exists($this, 'registerModule') &
         'Tidy Administration',
         'Customize your dotclear administration',
         'Franck Paul',
-        '11.6.1',
+        '11.7',
         [
-            'date'     => '2026-11-19T12:30:22+0100',
+            'date'     => '2026-11-30T11:18:18+0100',
             'requires' => [['core', '2.39']],
             'type'     => 'plugin',
             'settings' => [],
