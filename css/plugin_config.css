@@ -1,15 +1,20 @@
+.mini-config-container {
+  position: absolute;
+  inset-block-start: 2.5em;
+  inset-inline-end: 1em;
+  z-index: 1;
+}
+@media screen and (width <= 600px) {
+  .mini-config-container {
+    inset-block-start: 1.8em;
+    inset-inline-end: 0.5em;
+  }
+}
 a.button.mini-config {
   display: flex;
   padding: 0.25em;
   img {
     inline-size: 1em;
     block-size: 1em;
-  }
-}
-.new-stuff,
-.top-add,
-[role='alert'] {
-  &.mini-config {
-    margin-inline-end: 2.5em;
   }
 }
