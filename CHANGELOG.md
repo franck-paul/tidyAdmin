@@ -1,6 +1,6 @@
 # Changelog
 
-## 11.7.2 - 2026-12-01
+## 11.7.1 - 2026-12-01
 
 - Corrige le chargement du fichier de traduction.
 
