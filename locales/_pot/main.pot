@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Dotclear 2 tidyAdmin module\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-13 17:00+0200\n"
+"POT-Creation-Date: 2026-12-14 17:15+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -16,245 +16,254 @@ msgstr ""
 "Content-Type: text/plain; charset=CHARSET\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: ../git-plugins/tidyAdmin/src/Backend.php:29
-#: ../git-plugins/tidyAdmin/src/BackendBehaviors.php:291
+#: ../git-plugins/tidyAdmin/src/Backend.php:30
+#: ../git-plugins/tidyAdmin/src/BackendBehaviors.php:298
 msgid "Tidy Administration"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Backend.php:30
+#: ../git-plugins/tidyAdmin/src/Backend.php:31
 msgid "Customize your dotclear administration"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/BackendBehaviors.php:236
+#: ../git-plugins/tidyAdmin/src/BackendBehaviors.php:108
+msgid "Enable Javascript fetch requests (not permanent)"
+msgstr ""
+
+#: ../git-plugins/tidyAdmin/src/BackendBehaviors.php:109
+msgid "Disable Javascript fetch requests (not permanent)"
+msgstr ""
+
+#: ../git-plugins/tidyAdmin/src/BackendBehaviors.php:241
+#: ../git-plugins/tidyAdmin/src/BackendBehaviors.php:243
 msgid "Go to dashboard"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:199
+#: ../git-plugins/tidyAdmin/src/Manage.php:200
 msgid "Options updated"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:215
-#: ../git-plugins/tidyAdmin/src/Manage.php:245
-#: ../git-plugins/tidyAdmin/src/Manage.php:275
-#: ../git-plugins/tidyAdmin/src/Manage.php:305
-#: ../git-plugins/tidyAdmin/src/Manage.php:648
-#: ../git-plugins/tidyAdmin/src/Manage.php:698
-#: ../git-plugins/tidyAdmin/src/Manage.php:749
-#: ../git-plugins/tidyAdmin/src/Manage.php:800
+#: ../git-plugins/tidyAdmin/src/Manage.php:216
+#: ../git-plugins/tidyAdmin/src/Manage.php:248
+#: ../git-plugins/tidyAdmin/src/Manage.php:280
+#: ../git-plugins/tidyAdmin/src/Manage.php:312
+#: ../git-plugins/tidyAdmin/src/Manage.php:656
+#: ../git-plugins/tidyAdmin/src/Manage.php:705
+#: ../git-plugins/tidyAdmin/src/Manage.php:755
+#: ../git-plugins/tidyAdmin/src/Manage.php:805
 #, php-format
 msgid "Unable to write file %s. Please check the dotclear var folder permissions."
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:226
+#: ../git-plugins/tidyAdmin/src/Manage.php:229
 msgid "JS supplemental script updated"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:256
+#: ../git-plugins/tidyAdmin/src/Manage.php:261
 msgid "CSS supplemental rules updated"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:286
+#: ../git-plugins/tidyAdmin/src/Manage.php:293
 msgid "PO supplemental l10n updated"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:316
+#: ../git-plugins/tidyAdmin/src/Manage.php:325
 msgid "HTML head supplemental directives updated"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:410
+#: ../git-plugins/tidyAdmin/src/Manage.php:419
 msgid "System"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:411
+#: ../git-plugins/tidyAdmin/src/Manage.php:420
 msgid "Tidy administration settings"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:419
-#: ../git-plugins/tidyAdmin/src/Manage.php:421
+#: ../git-plugins/tidyAdmin/src/Manage.php:428
+#: ../git-plugins/tidyAdmin/src/Manage.php:430
 msgid "Options"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:430
+#: ../git-plugins/tidyAdmin/src/Manage.php:439
 msgid "These options will be set only for the current user"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:432
+#: ../git-plugins/tidyAdmin/src/Manage.php:441
 msgid "Header"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:438
+#: ../git-plugins/tidyAdmin/src/Manage.php:447
 msgid "Use mini Dotclear icon (top left) in header"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:444
+#: ../git-plugins/tidyAdmin/src/Manage.php:453
 msgid "Move the search form (main menu) in header"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:450
+#: ../git-plugins/tidyAdmin/src/Manage.php:459
 msgid "Double click on header to switch theme (not permanent)"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:455
+#: ../git-plugins/tidyAdmin/src/Manage.php:464
 #, php-format
 msgid "To permanently change theme go to <a href=\"%s\">your preferences</a>."
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:462
+#: ../git-plugins/tidyAdmin/src/Manage.php:471
 msgid "Add a button in header to stop or run Javascript fetch requests (not permanent)"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:468
+#: ../git-plugins/tidyAdmin/src/Manage.php:477
 msgid "Use an user-defined background color for header"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:478
+#: ../git-plugins/tidyAdmin/src/Manage.php:487
 msgid "Backgound color for header:"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:490
+#: ../git-plugins/tidyAdmin/src/Manage.php:499
 msgid "Backgound color for header (dark mode):"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:503
+#: ../git-plugins/tidyAdmin/src/Manage.php:512
 msgid "Menu and dock"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:509
+#: ../git-plugins/tidyAdmin/src/Manage.php:518
 msgid "Enabled mouse hover activation on collapser"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:515
+#: ../git-plugins/tidyAdmin/src/Manage.php:524
 msgid "Display dock with favorites"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:519
+#: ../git-plugins/tidyAdmin/src/Manage.php:528
 msgid "The dock will be hidden on small screens"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:525
+#: ../git-plugins/tidyAdmin/src/Manage.php:534
 msgid "Report the currently active favorite in the dock"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:532
+#: ../git-plugins/tidyAdmin/src/Manage.php:541
 msgid "Automatically hide/show the dock"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:536
+#: ../git-plugins/tidyAdmin/src/Manage.php:545
 msgid "The dock will be hidden/shown only if hovering over it is possible"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:539
+#: ../git-plugins/tidyAdmin/src/Manage.php:548
 msgid "Media manager"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:545
+#: ../git-plugins/tidyAdmin/src/Manage.php:554
 msgid "Clone the media manager search input in always visible area"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:551
+#: ../git-plugins/tidyAdmin/src/Manage.php:560
 msgid "Add an exchange button between alternative text and media description"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:557
+#: ../git-plugins/tidyAdmin/src/Manage.php:566
 msgid "Submit the form after exchanging the alternative text and media description (only if previous option is enabled)"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:561
+#: ../git-plugins/tidyAdmin/src/Manage.php:570
 msgid "Theme editor"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:567
+#: ../git-plugins/tidyAdmin/src/Manage.php:576
 msgid "Minify theme resources modified by the theme editor"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:573
+#: ../git-plugins/tidyAdmin/src/Manage.php:582
 msgid "Set theme editor in development mode"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:577
+#: ../git-plugins/tidyAdmin/src/Manage.php:586
 msgid "In development mode, custom files will be ignored and theme files will be editable"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:580
+#: ../git-plugins/tidyAdmin/src/Manage.php:589
 msgid "Tools"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:586
+#: ../git-plugins/tidyAdmin/src/Manage.php:595
 msgid "Move plugin settings link to top of page"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:592
+#: ../git-plugins/tidyAdmin/src/Manage.php:601
 msgid "Always display editor toolbar during edition"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:598
+#: ../git-plugins/tidyAdmin/src/Manage.php:607
 msgid "Display direct access menus on blog parameters page"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:604
+#: ../git-plugins/tidyAdmin/src/Manage.php:613
 msgid "Display direct access menus on preferences page"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:610
+#: ../git-plugins/tidyAdmin/src/Manage.php:619
 msgid "Keep the list of defined widgets visible while scrolling (widget management page)"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:615
-#: ../git-plugins/tidyAdmin/src/Manage.php:646
-#: ../git-plugins/tidyAdmin/src/Manage.php:696
-#: ../git-plugins/tidyAdmin/src/Manage.php:747
-#: ../git-plugins/tidyAdmin/src/Manage.php:798
+#: ../git-plugins/tidyAdmin/src/Manage.php:624
+#: ../git-plugins/tidyAdmin/src/Manage.php:655
+#: ../git-plugins/tidyAdmin/src/Manage.php:704
+#: ../git-plugins/tidyAdmin/src/Manage.php:754
+#: ../git-plugins/tidyAdmin/src/Manage.php:804
 msgid "Save"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:626
-#: ../git-plugins/tidyAdmin/src/Manage.php:628
+#: ../git-plugins/tidyAdmin/src/Manage.php:635
+#: ../git-plugins/tidyAdmin/src/Manage.php:637
 msgid "Supplemental CSS"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:653
+#: ../git-plugins/tidyAdmin/src/Manage.php:661
 msgid "Note: this supplemental CSS rules will surcharge the default CSS rules."
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:658
+#: ../git-plugins/tidyAdmin/src/Manage.php:666
 msgid "Sample CSS:"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:676
-#: ../git-plugins/tidyAdmin/src/Manage.php:678
+#: ../git-plugins/tidyAdmin/src/Manage.php:684
+#: ../git-plugins/tidyAdmin/src/Manage.php:686
 msgid "Supplemental JS"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:703
+#: ../git-plugins/tidyAdmin/src/Manage.php:710
 msgid "Note: this supplemental JS script will surcharge the default JS scripts."
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:708
+#: ../git-plugins/tidyAdmin/src/Manage.php:715
 msgid "Sample JS:"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:726
-#: ../git-plugins/tidyAdmin/src/Manage.php:728
+#: ../git-plugins/tidyAdmin/src/Manage.php:733
+#: ../git-plugins/tidyAdmin/src/Manage.php:735
 msgid "Supplemental PO"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:754
+#: ../git-plugins/tidyAdmin/src/Manage.php:760
 msgid "Note: this supplemental PO l10n will surcharge the default l10n."
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:759
+#: ../git-plugins/tidyAdmin/src/Manage.php:765
 msgid "Sample PO:"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:777
-#: ../git-plugins/tidyAdmin/src/Manage.php:779
+#: ../git-plugins/tidyAdmin/src/Manage.php:783
+#: ../git-plugins/tidyAdmin/src/Manage.php:785
 msgid "Supplemental HTML head directives"
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:805
+#: ../git-plugins/tidyAdmin/src/Manage.php:810
 msgid "Note: this supplemental HTML head directives will added to the default HTML head."
 msgstr ""
 
-#: ../git-plugins/tidyAdmin/src/Manage.php:810
+#: ../git-plugins/tidyAdmin/src/Manage.php:815
 msgid "Sample HTML head:"
 msgstr ""

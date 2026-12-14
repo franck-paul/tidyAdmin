@@ -11,6 +11,7 @@
  * @copyright Franck Paul contact@open-time.net
  * @copyright GPL-2.0 https://www.gnu.org/licenses/gpl-2.0.html
  */
+
 declare(strict_types=1);
 
 namespace Dotclear\Plugin\tidyAdmin;
@@ -60,14 +61,14 @@ class BackendBehaviors
         // Reduce home button
         if (App::auth()->prefs()->get('interface')->getBool('minidcicon', false)) {
             echo
-                My::cssLoad('dcicon.css') .
+            My::cssLoad('dcicon.css') .
                 My::jsLoad('dcicon.js');
         }
 
         // Load search form (menu) repositioning helper
         if (App::auth()->prefs()->get('interface')->getBool('movesearchmenu', false)) {
             echo
-                My::cssLoad('search_menu.css') .
+            My::cssLoad('search_menu.css') .
                 My::jsLoad('search_menu.js');
         }
 
@@ -76,7 +77,7 @@ class BackendBehaviors
             $request_uri = isset($_SERVER['REQUEST_URI']) && is_string($request_uri = $_SERVER['REQUEST_URI']) ? $request_uri : '';
             if ((bool) preg_match('/' . preg_quote(App::backend()->url()->get('admin.media'), '/') . '&?/', $request_uri)) {
                 echo
-                    My::cssLoad('search_media.css') .
+                My::cssLoad('search_media.css') .
                     My::jsLoad('search_media.js');
             }
         }
@@ -84,25 +85,29 @@ class BackendBehaviors
         // Add hover detection on collapser
         if (App::auth()->prefs()->get('interface')->getBool('hovercollapser', false)) {
             echo
-                My::jsLoad('hover_collapser.js');
+            My::jsLoad('hover_collapser.js');
         }
 
         // Move plugin settings link to top
         if (App::auth()->prefs()->get('interface')->getBool('pluginconfig', false)) {
             echo
-                My::cssLoad('plugin_config.css') .
+            My::cssLoad('plugin_config.css') .
                 My::jsLoad('plugin_config.js');
         }
 
         // Allow double click on header to switch theme
         if (App::auth()->prefs()->get('interface')->getBool('switchtheme', false)) {
             echo
-                My::jsLoad('switch_theme.js');
+            My::jsLoad('switch_theme.js');
         }
 
         // Switch fetch requests
         if (App::auth()->prefs()->get('interface')->getBool('switchfetch', false)) {
             echo
+            App::backend()->page()->jsJson('tidyadmin_switch_fetch', [
+                'on'  => __('Enable Javascript fetch requests (not permanent)'),
+                'off' => __('Disable Javascript fetch requests (not permanent)'),
+            ]) .
                 My::cssLoad('switch_fetch.css') .
                 My::jsLoad('switch_fetch.js');
         }
@@ -110,7 +115,7 @@ class BackendBehaviors
         // Always display legacy editor toolbar
         if (App::auth()->prefs()->get('interface')->getBool('stickytoolbar', false)) {
             echo
-                My::cssLoad('sticky_toolbar.css');
+            My::cssLoad('sticky_toolbar.css');
         }
 
         // Header color
@@ -159,7 +164,7 @@ class BackendBehaviors
             }
 
             echo
-                $head .
+            $head .
                 App::backend()->page()->jsJson('tidyadmin', [
                     'header_color'      => $header_color,
                     'header_background' => $header_background,
@@ -171,16 +176,16 @@ class BackendBehaviors
         // Swap alt/desc of media details
         if (App::auth()->prefs()->get('interface')->getBool('swapaltdescmedia', false)) {
             echo
-                App::backend()->page()->jsJson('tidyadmin_alt', [
-                    'auto_submit' => App::auth()->prefs()->get('interface')->getBool('swapaltdescmedia_submit', false),
-                ]) .
+            App::backend()->page()->jsJson('tidyadmin_alt', [
+                'auto_submit' => App::auth()->prefs()->get('interface')->getBool('swapaltdescmedia_submit', false),
+            ]) .
                 My::cssLoad('swap_alt_desc_media.css') .
                 My::jsLoad('swap_alt_desc_media.js');
         }
 
         if (App::auth()->prefs()->get('interface')->getBool('stickywidgets', false)) {
             echo
-                My::cssLoad('widgets.css');
+            My::cssLoad('widgets.css');
         }
 
         // User defined head directives
@@ -201,7 +206,7 @@ class BackendBehaviors
         if ($main && App::auth()->prefs()->get('interface')->getBool('dock', false)) {
             // Display favorites in dock
             echo
-                My::cssLoad('dock.css') .
+            My::cssLoad('dock.css') .
                 My::jsLoad('dock.js');
         }
 
@@ -281,7 +286,7 @@ class BackendBehaviors
                         array_values($dashboardIcons)
                     )
                 )
-            ->render();
+                ->render();
         }
 
         return '';
@@ -336,7 +341,8 @@ class BackendBehaviors
                 $minified_file = self::getMinifiedFile($file);
 
                 // First delete existing minified version
-                if ($minified_file !== ''
+                if (
+                    $minified_file !== ''
                     && file_exists($minified_file)
                     && is_writable($minified_file)
                 ) {
@@ -378,7 +384,8 @@ class BackendBehaviors
                 $minified_file = self::getMinifiedFile($file);
 
                 // First delete existing minified version
-                if ($minified_file !== ''
+                if (
+                    $minified_file !== ''
                     && file_exists($minified_file)
                     && is_writable($minified_file)
                 ) {

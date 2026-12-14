@@ -14,6 +14,8 @@ use Dotclear\Helper\L10n;
 
 L10n::$locales['Tidy Administration'] = '';
 L10n::$locales['Customize your dotclear administration'] = '';
+L10n::$locales['Enable Javascript fetch requests (not permanent)'] = '';
+L10n::$locales['Disable Javascript fetch requests (not permanent)'] = '';
 L10n::$locales['Go to dashboard'] = '';
 L10n::$locales['Options updated'] = '';
 L10n::$locales['Unable to write file %s. Please check the dotclear var folder permissions.'] = '';

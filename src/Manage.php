@@ -11,6 +11,7 @@
  * @copyright Franck Paul contact@open-time.net
  * @copyright GPL-2.0 https://www.gnu.org/licenses/gpl-2.0.html
  */
+
 declare(strict_types=1);
 
 namespace Dotclear\Plugin\tidyAdmin;
@@ -116,10 +117,10 @@ class Manage
 
         // Get demo content (js, css, po)
 
-        self::$js_demo_content   = (string) @file_get_contents(Path::reduce([__DIR__,'..','demo','admin.js']));
-        self::$css_demo_content  = (string) @file_get_contents(Path::reduce([__DIR__,'..','demo','admin.css']));
-        self::$po_demo_content   = (string) @file_get_contents(Path::reduce([__DIR__,'..','demo','admin.po']));
-        self::$html_demo_content = (string) @file_get_contents(Path::reduce([__DIR__,'..','demo','admin.html']));
+        self::$js_demo_content   = (string) @file_get_contents(Path::reduce([__DIR__, '..', 'demo', 'admin.js']));
+        self::$css_demo_content  = (string) @file_get_contents(Path::reduce([__DIR__, '..', 'demo', 'admin.css']));
+        self::$po_demo_content   = (string) @file_get_contents(Path::reduce([__DIR__, '..', 'demo', 'admin.po']));
+        self::$html_demo_content = (string) @file_get_contents(Path::reduce([__DIR__, '..', 'demo', 'admin.html']));
 
         // Get current content of JS file
 
@@ -397,14 +398,14 @@ class Manage
         $ui_stickywidgets = $interface_pref->getBool('stickywidgets', false);
 
         $head = App::backend()->page()->jsModal() .
-        App::backend()->page()->jsConfirmClose(
-            'options-form',
-            'css-form',
-            'js-form',
-            'po-form',
-            'html-form'
-        ) .
-        App::backend()->page()->jsPageTabs(self::$part);
+            App::backend()->page()->jsConfirmClose(
+                'options-form',
+                'css-form',
+                'js-form',
+                'po-form',
+                'html-form'
+            ) .
+            App::backend()->page()->jsPageTabs(self::$part);
         if ($ui_colorsyntax) {
             $head .= App::backend()->page()->jsLoadCodeMirror($ui_colorsyntax_theme);
         }
@@ -458,7 +459,7 @@ class Manage
                                             ->label((new Label(__('Double click on header to switch theme (not permanent)'), Label::INSIDE_TEXT_AFTER))),
                                     ]),
                                 (new Note())
-                                    ->class(['form-note','info'])
+                                    ->class(['form-note', 'info'])
                                     ->text(sprintf(
                                         __('To permanently change theme go to <a href="%s">your preferences</a>.'),
                                         App::backend()->url()->get('admin.user.preferences') . '#user-options'
@@ -478,32 +479,32 @@ class Manage
                                             ->class(['fitcontent', 'secondlevel'])
                                             ->tbody(
                                                 (new Tbody())
-                                                ->rows([
-                                                    (new Tr())
-                                                        ->items([
-                                                            (new Td())
-                                                                ->items([
-                                                                    (new Label(__('Backgound color for header:'), Label::OL_TF))
-                                                                        ->for('ui_headercolor'),
-                                                                ]),
-                                                            (new Td())
-                                                                ->items([
-                                                                    (new Color('ui_headercolor', $ui_headercolor)),
-                                                                ]),
-                                                        ]),
-                                                    (new Tr())
-                                                        ->items([
-                                                            (new Td())
-                                                                ->items([
-                                                                    (new Label(__('Backgound color for header (dark mode):'), Label::OL_TF))
-                                                                        ->for('ui_headercolor_dark'),
-                                                                ]),
-                                                            (new Td())
-                                                                ->items([
-                                                                    (new Color('ui_headercolor_dark', $ui_headercolor_dark)),
-                                                                ]),
-                                                        ]),
-                                                ])
+                                                    ->rows([
+                                                        (new Tr())
+                                                            ->items([
+                                                                (new Td())
+                                                                    ->items([
+                                                                        (new Label(__('Backgound color for header:'), Label::OL_TF))
+                                                                            ->for('ui_headercolor'),
+                                                                    ]),
+                                                                (new Td())
+                                                                    ->items([
+                                                                        (new Color('ui_headercolor', $ui_headercolor)),
+                                                                    ]),
+                                                            ]),
+                                                        (new Tr())
+                                                            ->items([
+                                                                (new Td())
+                                                                    ->items([
+                                                                        (new Label(__('Backgound color for header (dark mode):'), Label::OL_TF))
+                                                                            ->for('ui_headercolor_dark'),
+                                                                    ]),
+                                                                (new Td())
+                                                                    ->items([
+                                                                        (new Color('ui_headercolor_dark', $ui_headercolor_dark)),
+                                                                    ]),
+                                                            ]),
+                                                    ])
                                             ),
                                     ]),
                             ]),
@@ -622,7 +623,7 @@ class Manage
                             ->items([
                                 (new Submit(['opts'], __('Save')))
                                     ->accesskey('s'),
-                                ... My::hiddenFields(),
+                                ...My::hiddenFields(),
                             ]),
                     ]),
             ])
@@ -651,10 +652,9 @@ class Manage
                         (new Para())
                             ->items([
                                 (self::$css_writable ?
-                                (new Submit(['css'], __('Save')))
-                                    ->accesskey('s') :
-                                (new Text(null, sprintf(__('Unable to write file %s. Please check the dotclear var folder permissions.'), self::$css_file)))),
-                                ... My::hiddenFields(),
+                                    (new Submit(['css'], __('Save')))
+                                    ->accesskey('s') : (new Text(null, sprintf(__('Unable to write file %s. Please check the dotclear var folder permissions.'), self::$css_file)))),
+                                ...My::hiddenFields(),
                             ]),
                         (new Para())
                             ->items([
@@ -701,10 +701,9 @@ class Manage
                         (new Para())
                             ->items([
                                 (self::$js_writable ?
-                                (new Submit(['js'], __('Save')))
-                                    ->accesskey('s') :
-                                (new Text(null, sprintf(__('Unable to write file %s. Please check the dotclear var folder permissions.'), self::$js_file)))),
-                                ... My::hiddenFields(),
+                                    (new Submit(['js'], __('Save')))
+                                    ->accesskey('s') : (new Text(null, sprintf(__('Unable to write file %s. Please check the dotclear var folder permissions.'), self::$js_file)))),
+                                ...My::hiddenFields(),
                             ]),
                         (new Para())
                             ->items([
@@ -752,10 +751,9 @@ class Manage
                         (new Para())
                             ->items([
                                 (self::$po_writable ?
-                                (new Submit(['po'], __('Save')))
-                                    ->accesskey('s') :
-                                (new Text(null, sprintf(__('Unable to write file %s. Please check the dotclear var folder permissions.'), self::$po_file)))),
-                                ... My::hiddenFields(),
+                                    (new Submit(['po'], __('Save')))
+                                    ->accesskey('s') : (new Text(null, sprintf(__('Unable to write file %s. Please check the dotclear var folder permissions.'), self::$po_file)))),
+                                ...My::hiddenFields(),
                             ]),
                         (new Para())
                             ->items([
@@ -803,10 +801,9 @@ class Manage
                         (new Para())
                             ->items([
                                 (self::$html_writable ?
-                                (new Submit(['html'], __('Save')))
-                                    ->accesskey('s') :
-                                (new Text(null, sprintf(__('Unable to write file %s. Please check the dotclear var folder permissions.'), self::$html_file)))),
-                                ... My::hiddenFields(),
+                                    (new Submit(['html'], __('Save')))
+                                    ->accesskey('s') : (new Text(null, sprintf(__('Unable to write file %s. Please check the dotclear var folder permissions.'), self::$html_file)))),
+                                ...My::hiddenFields(),
                             ]),
                         (new Para())
                             ->items([

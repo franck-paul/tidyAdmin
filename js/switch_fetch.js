@@ -5,14 +5,16 @@ dotclear.ready(() => {
   if (document.querySelector('body').classList.contains('popup')) {
     return;
   }
+  const data = dotclear.getData('tidyadmin_switch_fetch');
+
   const svgOn =
-    '<svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><path d="m0 0h48v48h-48z" opacity="0"/><g fill="none"><path d="m0 0h24v24h-24z" transform="scale(2)"/><path d="m20 11c-.50272384-3.61746266-3.36413073-6.45106703-6.98632935-6.9184475-3.62219863-.46738047-7.10916219 1.54707933-8.51367065 4.9184475m-.5-4v4h4" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" transform="scale(2)"/><path d="m4 13c.50272384 3.61746266 3.36413073 6.45106703 6.98632935 6.9184475 3.62219863.46738047 7.10916219-1.54707933 8.51367065-4.9184475m.5 4v-4h-4" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" transform="matrix(2 0 0 2 0 0)"/></g></svg>';
+    '<svg clip-rule="evenodd" fill-rule="evenodd" stroke-linecap="round" stroke-miterlimit="10" viewBox="0 0 58 29" xmlns="http://www.w3.org/2000/svg"><path d="m45 26h-32c-7.15 0-13-5.85-13-13s5.85-13 13-13h32c7.15 0 13 5.85 13 13s-5.85 13-13 13z" fill="#e7eced" fill-rule="nonzero" transform="translate(0 1.5)"/><circle cx="45" cy="14.5" fill="#88c057" r="9" stroke="#659c35" stroke-width="2"/></svg>';
   const svgOff =
-    '<svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><path d="m0 0h48v48h-48z" opacity="0"/><g fill="none"><path d="m0 0h24v24h-24z" transform="scale(2)"/><path d="m20 11c-.34919763-2.51212885-1.85491385-4.71566486-4.06840156-5.9538904-2.21348772-1.23822554-4.87917082-1.36817127-7.20259844-.3511096m-2.41 1.624c-.78105512.76174768-1.39981578 1.67373081-1.819 2.681m-.5-4v4h4" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" transform="scale(2)"/><path d="m4 13c.42030755 3.02445089 2.50575137 5.55551942 5.39396632 6.54656736 2.88821495.99104793 6.08832553.27363866 8.27703368-1.85556736m2.329-1.691v-1h-1" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" transform="matrix(2 0 0 2 0 0)"/><path d="m3 3 18 18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" transform="scale(2)"/></g></svg>';
+    '<svg clip-rule="evenodd" fill-rule="evenodd" stroke-linecap="round" stroke-miterlimit="10" viewBox="0 0 58 29" xmlns="http://www.w3.org/2000/svg"><path d="m13 58h32c7.15 0 13-5.85 13-13s-5.85-13-13-13h-32c-7.15 0-13 5.85-13 13s5.85 13 13 13z" fill="#e7eced" fill-rule="nonzero" transform="translate(0 -30.5)"/><circle cx="13" cy="14.5" fill="#ed7161" r="9" stroke="#d75a4a" stroke-width="2"/></svg>';
 
   // Create the buttons
-  const btnOn = dotclear.htmlToNode(`<button id="tidy-switch-fetch" title="Off" class="tidy-fetch-on">${svgOn}</button>`);
-  const btnOff = dotclear.htmlToNode(`<button id="tidy-switch-fetch" title="On" class="tidy-fetch-off">${svgOff}</button>`);
+  const btnOn = dotclear.htmlToNode(`<button id="tidy-switch-fetch" title="${data.on}" class="tidy-fetch-on">${svgOn}</button>`);
+  const btnOff = dotclear.htmlToNode(`<button id="tidy-switch-fetch" title="${data.off}" class="tidy-fetch-off">${svgOff}</button>`);
 
   // Set current mode
   const switchMode = (stop = false) => {
