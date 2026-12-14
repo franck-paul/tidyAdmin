@@ -14,6 +14,8 @@ use Dotclear\Helper\L10n;
 
 L10n::$locales['Tidy Administration'] = 'Personnalisation de l\'administration';
 L10n::$locales['Customize your dotclear administration'] = 'Changez l\'aspect de votre administration';
+L10n::$locales['Enable Javascript fetch requests (not permanent)'] = 'Activer les requêtes fetch JavaScript (temporaire)';
+L10n::$locales['Disable Javascript fetch requests (not permanent)'] = 'Désactiver les requêtes fetch JavaScript (temporaire)';
 L10n::$locales['Go to dashboard'] = 'Aller au tableau de bord';
 L10n::$locales['Options updated'] = 'Les options ont été mises à jour';
 L10n::$locales['Unable to write file %s. Please check the dotclear var folder permissions.'] = 'Impossible d\'écrire le fichier %s. Vérifiez les permissions du dossier var.';
