@@ -1,6 +1,6 @@
 # Changelog
 
-## 11.8 — 2026-12-14
+## 11.8, 11.8.1 — 2026-12-14
 
 - Reprise du look du bouton d'activation/désactivation des requêtes Fetch javascript.
 
