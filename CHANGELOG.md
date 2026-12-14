@@ -1,10 +1,14 @@
 # Changelog
 
-## 11.7.1 - 2026-12-01
+## 11.8 — 2026-12-14
+
+- Reprise du look du bouton d'activation/désactivation des requêtes Fetch javascript.
+
+## 11.7.1 — 2026-12-01
 
 - Corrige le chargement du fichier de traduction.
 
-## 11.7 - 2026-11-30
+## 11.7 — 2026-11-30
 
 - Déplacement des boutons « Config », « Préférences utilisateur » et « Paramètres du blog » plus haut afin d'éviter qu'ils n'empiètent sur le contenu
 
