@@ -1,5 +1,9 @@
 # Changelog
 
+## 11.8.2 — 2026-12-15
+
+- Review accessibility issues on JS fetch on/off button
+
 ## 11.8, 11.8.1 — 2026-12-14
 
 - Reprise du look du bouton d'activation/désactivation des requêtes Fetch javascript.

@@ -1,4 +1,5 @@
-#tidy-switch-fetch {
+#tidy-switch-fetch_on,
+#tidy-switch-fetch_off {
   inline-size: 2em;
   block-size: 2em;
   padding: 0;
