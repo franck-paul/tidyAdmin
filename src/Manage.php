@@ -410,7 +410,9 @@ class Manage
             $head .= App::backend()->page()->jsLoadCodeMirror($ui_colorsyntax_theme);
         }
 
-        $head .= My::jsLoad('admin.js') . My::cssLoad('style.css');
+        $head .= My::jsLoad('admin.js') .
+        My::cssLoad('style.css') .
+        App::backend()->page()->jsConfirmClose('options-form', 'css-form', 'js-form', 'po-form', 'html-form');
 
         App::backend()->page()->openModule(My::name(), $head);
 
