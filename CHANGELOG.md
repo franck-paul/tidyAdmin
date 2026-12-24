@@ -1,8 +1,12 @@
 # Changelog
 
-## 11.9 — 2026-12-24
+## 11.10 — 2026-12-24
 
 - Add check and cross marks to enable/disable JS fetch button image
+
+## 11.9 — 2026-12-19
+
+- Add form monitoring
 
 ## 11.8.2 — 2026-12-15
 
